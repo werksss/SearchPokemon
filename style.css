@@ -1,0 +1,68 @@
+body{
+    background: url(img/шрек.jpg);
+    background-size: cover;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.search-form{
+    display: flex;
+    justify-content: center;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid black;
+    border-radius: 5rem;
+}
+
+#search{
+    font-size: 32px;
+    border: none;
+    background: none;
+    outline: none;
+    border-bottom: 2px solid rgb(0, 0, 0);
+}
+
+#search::placeholder{
+    color: black;
+}
+
+#submit{
+    border: none;
+    background: none;
+    font-size: 32px;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pokemon{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.3);
+    border: 3px solid black;
+    border-radius: 5rem;
+    min-width: 200px;
+    color:springgreen;
+}
+
+.pokemon img{
+    width: 100%;
+}
+
+.pokemon p, li{
+    font-size: 23px;
+}
+
+.pokemon h1{
+    font-size: 40px;
+}
